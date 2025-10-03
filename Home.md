@@ -3,12 +3,12 @@
 Добро пожаловать в документацию проекта «Махачкала» — сети ресторанов с уникальным предложением «шаурма за 5 рублей».
 
 ## Разделы
-- [Функциональные требования](./FUNCTIONAL_REQUIREMENTS.md)
-- [Диаграмма файлов приложения](./FILE_DIAGRAM.md)
-- [Дополнительная спецификация](./SUPPLEMENTARY_SPEC.md)
-- [Схема базы данных](./DB_SCHEMA.md)
-- [API-проекта](./API_SPEC.md)
-- [Презентация проекта](./PRESENTATION.md)
+- [Функциональные требования](https://github.com/fpmi-hci-2025/project11a-alhamdulillah/wiki/FUNCTIONAL_REQUIREMENTS)
+- [Диаграмма файлов приложения](https://github.com/fpmi-hci-2025/project11a-alhamdulillah/wiki/FILE_DIAGRAM)
+- [Дополнительная спецификация](https://github.com/fpmi-hci-2025/project11a-alhamdulillah/wiki/SUPPLEMENTARY_SPEC)
+- [Схема базы данных](https://github.com/fpmi-hci-2025/project11a-alhamdulillah/wiki/DB_SCHEME)
+- [API-проекта](https://github.com/fpmi-hci-2025/project11a-alhamdulillah/wiki/API_SPEC)
+- [Презентация проекта](https://github.com/fpmi-hci-2025/project11a-alhamdulillah/wiki/PRESENTATION)
 
 ## Краткое описание
 Приложение (веб и мобильное) позволяет клиентам быстро заказывать еду, а сотрудникам — эффективно управлять меню и заказами. Ключевая особенность — культурный дагестанский колорит и акцент на акционных позициях (шаурма по 5 руб.).
